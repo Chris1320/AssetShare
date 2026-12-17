@@ -196,9 +196,9 @@ wheels = [
 
 [[package]]
 name = "nuitka"
-version = "4.3.5"
+version = "4.4.3"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/5f/ec/a9a448d2c429865483fdecf3e4d60e4dcdb8738085337cbd2482ec6468ef/nuitka-4.3.5.tar.gz", hash = "sha256:ca1dabc274b95efa7a46597f464ec27484b30f32cb89872d14d66541284d4f01", size = 4780637, upload-time = "2026-11-08T13:01:00.034Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/98/10/23da3bb108ddadd64dca0f6d8f5ddf2a483f1bb2804aff45d1ff6bcbb9f3/nuitka-4.4.3.tar.gz", hash = "sha256:e6fbbd2890b697befcc974d8afbd699d0e5d25c1960cd8a7461a0297fdaa6950", size = 5071608, upload-time = "2026-12-12T03:52:57.112Z" }
 
 [[package]]
 name = "packaging"
